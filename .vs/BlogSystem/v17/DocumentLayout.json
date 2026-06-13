@@ -1,0 +1,373 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.web\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|solutionrelative:blogsystem.web\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.web\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|solutionrelative:blogsystem.web\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.web\\views\\auth\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|solutionrelative:blogsystem.web\\views\\auth\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.web\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|solutionrelative:blogsystem.web\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|solutionrelative:blogsystem.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.web\\filter\\requiredloginsessionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|solutionrelative:blogsystem.web\\filter\\requiredloginsessionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|solutionrelative:blogsystem.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{325F36DA-B222-4580-AAE7-851414D7FD93}|BlogSystem.Application\\BlogSystem.Application.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.application\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{325F36DA-B222-4580-AAE7-851414D7FD93}|BlogSystem.Application\\BlogSystem.Application.csproj|solutionrelative:blogsystem.application\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{325F36DA-B222-4580-AAE7-851414D7FD93}|BlogSystem.Application\\BlogSystem.Application.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.application\\interfaces\\iuserroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{325F36DA-B222-4580-AAE7-851414D7FD93}|BlogSystem.Application\\BlogSystem.Application.csproj|solutionrelative:blogsystem.application\\interfaces\\iuserroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{325F36DA-B222-4580-AAE7-851414D7FD93}|BlogSystem.Application\\BlogSystem.Application.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.application\\services\\userroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{325F36DA-B222-4580-AAE7-851414D7FD93}|BlogSystem.Application\\BlogSystem.Application.csproj|solutionrelative:blogsystem.application\\services\\userroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.web\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|solutionrelative:blogsystem.web\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.web\\controllers\\selectrolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|solutionrelative:blogsystem.web\\controllers\\selectrolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|solutionrelative:blogsystem.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{325F36DA-B222-4580-AAE7-851414D7FD93}|BlogSystem.Application\\BlogSystem.Application.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.application\\interfaces\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{325F36DA-B222-4580-AAE7-851414D7FD93}|BlogSystem.Application\\BlogSystem.Application.csproj|solutionrelative:blogsystem.application\\interfaces\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{325F36DA-B222-4580-AAE7-851414D7FD93}|BlogSystem.Application\\BlogSystem.Application.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{325F36DA-B222-4580-AAE7-851414D7FD93}|BlogSystem.Application\\BlogSystem.Application.csproj|solutionrelative:blogsystem.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{325F36DA-B222-4580-AAE7-851414D7FD93}|BlogSystem.Application\\BlogSystem.Application.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{325F36DA-B222-4580-AAE7-851414D7FD93}|BlogSystem.Application\\BlogSystem.Application.csproj|solutionrelative:blogsystem.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.web\\views\\shared\\partials\\_sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|solutionrelative:blogsystem.web\\views\\shared\\partials\\_sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.web\\views\\shared\\partials\\_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|solutionrelative:blogsystem.web\\views\\shared\\partials\\_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.web\\commons\\services\\sessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|solutionrelative:blogsystem.web\\commons\\services\\sessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.web\\commons\\interfaces\\isessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|solutionrelative:blogsystem.web\\commons\\interfaces\\isessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.web\\commons\\services\\authclaimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|solutionrelative:blogsystem.web\\commons\\services\\authclaimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|d:\\be2508\\asp_net2508\\blogsystem\\blogsystem.web\\commons\\interfaces\\iauthclaimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD692FB3-857B-4F25-9ACA-DA24C0264723}|BlogSystem.Web\\BlogSystem.Web.csproj|solutionrelative:blogsystem.web\\commons\\interfaces\\iauthclaimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "BlogSystem.Web\\Views\\Category\\Index.cshtml",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "BlogSystem.Web\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-30T08:38:39.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "BlogSystem.Web\\Views\\Category\\Create.cshtml",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "BlogSystem.Web\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-30T08:38:37.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Accessdenied.cshtml",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Views\\Auth\\Accessdenied.cshtml",
+              "RelativeDocumentMoniker": "BlogSystem.Web\\Views\\Auth\\Accessdenied.cshtml",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Views\\Auth\\Accessdenied.cshtml",
+              "RelativeToolTip": "BlogSystem.Web\\Views\\Auth\\Accessdenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-30T08:38:33.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "BlogSystem.Web\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "BlogSystem.Web\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-30T08:36:43.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "BlogSystem.Web\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "BlogSystem.Web\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-30T08:36:40.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RequiredLoginSessionFilter.cs",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Filter\\RequiredLoginSessionFilter.cs",
+              "RelativeDocumentMoniker": "BlogSystem.Web\\Filter\\RequiredLoginSessionFilter.cs",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Filter\\RequiredLoginSessionFilter.cs",
+              "RelativeToolTip": "BlogSystem.Web\\Filter\\RequiredLoginSessionFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T08:36:27.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "BlogSystem.Web\\appsettings.json",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\appsettings.json",
+              "RelativeToolTip": "BlogSystem.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-21T13:12:18.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserRoleService.cs",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Application\\Services\\UserRoleService.cs",
+              "RelativeDocumentMoniker": "BlogSystem.Application\\Services\\UserRoleService.cs",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Application\\Services\\UserRoleService.cs",
+              "RelativeToolTip": "BlogSystem.Application\\Services\\UserRoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:31:27.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IUserRoleService.cs",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Application\\Interfaces\\IUserRoleService.cs",
+              "RelativeDocumentMoniker": "BlogSystem.Application\\Interfaces\\IUserRoleService.cs",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Application\\Interfaces\\IUserRoleService.cs",
+              "RelativeToolTip": "BlogSystem.Application\\Interfaces\\IUserRoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:31:20.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Application\\Services\\RoleService.cs",
+              "RelativeDocumentMoniker": "BlogSystem.Application\\Services\\RoleService.cs",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Application\\Services\\RoleService.cs",
+              "RelativeToolTip": "BlogSystem.Application\\Services\\RoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:30:06.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IRoleService.cs",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Application\\Interfaces\\IRoleService.cs",
+              "RelativeDocumentMoniker": "BlogSystem.Application\\Interfaces\\IRoleService.cs",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Application\\Interfaces\\IRoleService.cs",
+              "RelativeToolTip": "BlogSystem.Application\\Interfaces\\IRoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:29:58.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "BlogSystem.Application\\Services\\AuthService.cs",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "BlogSystem.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:28:14.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "BlogSystem.Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "BlogSystem.Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:25:05.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Sidebar.cshtml",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Views\\Shared\\Partials\\_Sidebar.cshtml",
+              "RelativeDocumentMoniker": "BlogSystem.Web\\Views\\Shared\\Partials\\_Sidebar.cshtml",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Views\\Shared\\Partials\\_Sidebar.cshtml",
+              "RelativeToolTip": "BlogSystem.Web\\Views\\Shared\\Partials\\_Sidebar.cshtml",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAFAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T08:19:28.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Program.cs",
+              "RelativeDocumentMoniker": "BlogSystem.Web\\Program.cs",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Program.cs",
+              "RelativeToolTip": "BlogSystem.Web\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABAAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T12:36:04.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "BlogSystem.Web\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "BlogSystem.Web\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T07:32:00.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SelectRoleController.cs",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Controllers\\SelectRoleController.cs",
+              "RelativeDocumentMoniker": "BlogSystem.Web\\Controllers\\SelectRoleController.cs",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Controllers\\SelectRoleController.cs",
+              "RelativeToolTip": "BlogSystem.Web\\Controllers\\SelectRoleController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:12:34.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Navbar.cshtml",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Views\\Shared\\Partials\\_Navbar.cshtml",
+              "RelativeDocumentMoniker": "BlogSystem.Web\\Views\\Shared\\Partials\\_Navbar.cshtml",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Views\\Shared\\Partials\\_Navbar.cshtml",
+              "RelativeToolTip": "BlogSystem.Web\\Views\\Shared\\Partials\\_Navbar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T08:16:40.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SessionService.cs",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Commons\\Services\\SessionService.cs",
+              "RelativeDocumentMoniker": "BlogSystem.Web\\Commons\\Services\\SessionService.cs",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Commons\\Services\\SessionService.cs",
+              "RelativeToolTip": "BlogSystem.Web\\Commons\\Services\\SessionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T07:44:02.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ISessionService.cs",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Commons\\Interfaces\\ISessionService.cs",
+              "RelativeDocumentMoniker": "BlogSystem.Web\\Commons\\Interfaces\\ISessionService.cs",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Commons\\Interfaces\\ISessionService.cs",
+              "RelativeToolTip": "BlogSystem.Web\\Commons\\Interfaces\\ISessionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T07:41:56.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthClaimService.cs",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Commons\\Services\\AuthClaimService.cs",
+              "RelativeDocumentMoniker": "BlogSystem.Web\\Commons\\Services\\AuthClaimService.cs",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Commons\\Services\\AuthClaimService.cs",
+              "RelativeToolTip": "BlogSystem.Web\\Commons\\Services\\AuthClaimService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwCAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T07:36:00.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IAuthClaimService.cs",
+              "DocumentMoniker": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Commons\\Interfaces\\IAuthClaimService.cs",
+              "RelativeDocumentMoniker": "BlogSystem.Web\\Commons\\Interfaces\\IAuthClaimService.cs",
+              "ToolTip": "D:\\BE2508\\ASP_NET2508\\BlogSystem\\BlogSystem.Web\\Commons\\Interfaces\\IAuthClaimService.cs",
+              "RelativeToolTip": "BlogSystem.Web\\Commons\\Interfaces\\IAuthClaimService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T07:34:18.773Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

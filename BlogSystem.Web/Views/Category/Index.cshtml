@@ -1,0 +1,18 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "~/Views/Shared/_BlogLayout.cshtml";
+    ViewData["Title"] = "Category Page";
+    ViewData["breadcrumb"] = "Category";
+    ViewData["breadcrumb-item"] = "List data";
+}
+<div class="row">
+    <div class="col-sm-12 col-md-12 col-lg-12">
+        <h4>This is category page</h4>
+        <button class="btn btn-primary js-btn-click">Click me</button>
+    </div>
+</div>
+@section Javascripts {
+    <script src="~/blogs/js/custom.js"></script>
+}
